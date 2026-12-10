@@ -1,0 +1,14 @@
+name: AutoMine
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Automatically mines the block you are looking at while enabled.
+commands:
+  automine:
+    description: Toggles auto-mining mode.
+    usage: /automine [off|on]
+    permission: automine.use
+permissions:
+  automine.use:
+    description: Allows using the auto-mine toggle.
+    default: true
